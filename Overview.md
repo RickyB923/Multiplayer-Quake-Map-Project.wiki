@@ -1,0 +1,1 @@
+This project is meant to showcase 3D level design skill. Using the Quake engine and the TrenchBroom level editor, I've created a 2-4 player deathmatch arena for competitive Quake matches. This wiki will contain lots of information about the design process, rough drafts, block outs, as well as inspiration and theming.
