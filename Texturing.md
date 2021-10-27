@@ -3,7 +3,7 @@ For the texturing of this map, I wanted to properly evoke a sense of place. I wa
 <br>
 ![](https://quakemapstorage.files.wordpress.com/2021/10/screenshot-12.png?w=1024) 
 <br>
-^This screenshot does a good job to show the theme I was going for with this level. Very dingy and ancient, like an old dungeon. The cracked stone floor makes the level feel like an ancient battleground in a ruined city. When exploring the level I hope the player wonders what this place is and why it was built. The torches on the wall are a good design element and are used throughout the level. They also provide a light source for the map, you can read more about the lighting here.^
+^This screenshot does a good job to show the theme I was going for with this level. Very dingy and ancient, like an old dungeon. The cracked stone floor makes the level feel like an ancient battleground in a ruined city. When exploring the level I hope the player wonders what this place is and why it was built. The torches on the wall are a good design element and are used throughout the level. They also provide a light source for the map, you can read more about the lighting [here.^](https://github.com/RickyB923/Multiplayer-Quake-Map-Project/wiki/Lighting)
 <br>
 ## Guidance and Orientation
 When texturing the map, I always kept understandability and usability in my mind. Texturing is a great way to guide the player gently, textures should avoid confusing or disorienting patterns that could cause the player to get lost.
